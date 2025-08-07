@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Danh sách mục tiêu</title>
+</head>
+<body>
+    <h1>Danh sách mục tiêu đã đặt</h1>
+    <ul>
+        {% for goal in goals %}
+            <li><strong>{{ goal.content }}</strong> - Hoàn thành trước: {{ goal.date }}</li>
+        {% endfor %}
+    </ul>
+    <br>
+    <a href="/">Quay lại đặt mục tiêu</a>
+</body>
+</html>
